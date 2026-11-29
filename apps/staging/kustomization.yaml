@@ -17,4 +17,5 @@ resources:
   - vaultwarden
   - applications
   - commafeed
+  - jellyfin
   - wallabag

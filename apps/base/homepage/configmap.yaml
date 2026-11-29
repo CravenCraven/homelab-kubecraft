@@ -55,6 +55,11 @@ data:
             href: https://zentao.projectpattie.com
             description: Project management
             icon: zentao.png
+        - Jellyfin:
+            href: https://jellyfin.projectpattie.com
+            description: Media server
+            icon: jellyfin.png
+            siteMonitor: http://jellyfin.jellyfin.svc.cluster.local/health
 
     - Infra:
         - Project Pattie:
