@@ -19,7 +19,7 @@ spec:
         runAsGroup: 1000
       containers:
         - name: littlelink
-          image: timothystewart6/littlelink-server@sha256:0dc5c21e63e1a398e036c851b207a42a740481785af4b937b46ac4caecda1148
+          image: timothystewart6/littlelink-server@sha256:a5b901fba75b809af567f6874cc9b5b1d8c191886969ee95222545ca5ac36e44
           ports:
             - containerPort: 3000
           env:
