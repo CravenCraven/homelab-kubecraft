@@ -1,0 +1,14 @@
+apiVersion: monitoring.coreos.com/v1
+kind: PodMonitor
+metadata:
+  name: applications-db
+  namespace: monitoring
+spec:
+  namespaceSelector:
+    matchNames:
+      - applications
+  selector:
+    matchLabels:
+      cnpg.io/cluster: applications-db
+  podMetricsEndpoints:
+    - port: metrics

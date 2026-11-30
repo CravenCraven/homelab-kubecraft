@@ -1,0 +1,14 @@
+apiVersion: monitoring.coreos.com/v1
+kind: PodMonitor
+metadata:
+  name: wallabag-db
+  namespace: monitoring
+spec:
+  namespaceSelector:
+    matchNames:
+      - wallabag
+  selector:
+    matchLabels:
+      cnpg.io/cluster: wallabag-db
+  podMetricsEndpoints:
+    - port: metrics

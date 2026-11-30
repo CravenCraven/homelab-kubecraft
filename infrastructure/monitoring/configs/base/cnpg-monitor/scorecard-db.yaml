@@ -1,0 +1,14 @@
+apiVersion: monitoring.coreos.com/v1
+kind: PodMonitor
+metadata:
+  name: scorecard-db
+  namespace: monitoring
+spec:
+  namespaceSelector:
+    matchNames:
+      - scorecard
+  selector:
+    matchLabels:
+      cnpg.io/cluster: scorecard-db
+  podMetricsEndpoints:
+    - port: metrics
