@@ -1,0 +1,21 @@
+apiVersion: monitoring.coreos.com/v1
+kind: ServiceMonitor
+metadata:
+  name: uptime-kuma
+  namespace: monitoring
+spec:
+  namespaceSelector:
+    matchNames:
+      - uptime-kuma
+  selector:
+    matchLabels:
+      app.kubernetes.io/name: uptime-kuma
+  endpoints:
+    - port: http
+      basicAuth:
+        username:
+          key: username
+          name: uptime-kuma-metrics
+        password:
+          key: password
+          name: uptime-kuma-metrics

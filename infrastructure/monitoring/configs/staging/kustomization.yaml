@@ -3,3 +3,4 @@ kind: Kustomization
 resources:
   - traefik-monitor
   - cnpg-monitor
+  - uptime-kuma-monitor
