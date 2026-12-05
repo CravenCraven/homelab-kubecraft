@@ -1,0 +1,20 @@
+# Copyright (C) 2019, Wazuh Inc.
+#
+# This program is a free software; you can redistribute it
+# and/or modify it under the terms of the GNU General Public
+# License (version 2) as published by the FSF - Free Software
+# Foundation.
+
+# Wazuh StorageClass
+
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: wazuh-storage
+
+# Microk8s is our standard for local development
+provisioner: rancher.io/local-path
+volumeBindingMode: WaitForFirstConsumer
+
+# k3s's built-in local-path storager the column "Provisioner"
+# with: "kubectl get sc" and look fo
