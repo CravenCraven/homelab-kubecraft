@@ -4,3 +4,4 @@ resources:
   - traefik-monitor
   - cnpg-monitor
   - uptime-kuma-monitor
+  - cloudflared-monitor
