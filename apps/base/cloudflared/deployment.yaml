@@ -16,6 +16,9 @@ spec:
       containers:
       - name: cloudflared
         image: cloudflare/cloudflared:2026.10.3
+        ports:
+        - name: metrics
+          containerPort: 2000
         args:
         - tunnel
         - --config
