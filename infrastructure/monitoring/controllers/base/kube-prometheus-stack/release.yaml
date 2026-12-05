@@ -45,6 +45,19 @@ spec:
       prometheusSpec:
         podMonitorSelectorNilUsesHelmValues: false
         serviceMonitorSelectorNilUsesHelmValues: false
+        retention: 90d
+        retentionSize: 70GB
+        nodeSelector:
+          kubernetes.io/hostname: biggie-smalls
+        storageSpec:
+          volumeClaimTemplate:
+            spec:
+              storageClassName: local-path
+              accessModes:
+                - ReadWriteOnce
+              resources:
+                requests:
+                  storage: 80Gi
     kube-state-metrics:
       rbac:
         extraRules:
