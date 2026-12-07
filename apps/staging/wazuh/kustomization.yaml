@@ -10,9 +10,14 @@ resources:
   - wazuh-api-cred-secret.yaml
   - wazuh-authd-pass-secret.yaml
   - wazuh-cluster-key-secret.yaml
+  - ingress.yaml
+  - middleware.yaml
+  - authentik-service.yaml
+  - servers-transport.yaml
 patches:
 - path: storage-class.yaml
 - path: indexer-resources.yaml
 - path: wazuh-resources.yaml
 - path: node-selector.yaml
 - path: storage-size.yaml
+- path: dashboard-service-patch.yaml

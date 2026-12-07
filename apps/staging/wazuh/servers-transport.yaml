@@ -1,0 +1,6 @@
+apiVersion: traefik.io/v1alpha1
+kind: ServersTransport
+metadata:
+  name: dashboard-transport
+spec:
+  insecureSkipVerify: true
