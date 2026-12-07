@@ -5,6 +5,11 @@ resources:
   - ../../base/wazuh
   - indexer-certs.yaml
   - dashboard-certs.yaml
+  - indexer-cred-secret.yaml
+  - dashboard-cred-secret.yaml
+  - wazuh-api-cred-secret.yaml
+  - wazuh-authd-pass-secret.yaml
+  - wazuh-cluster-key-secret.yaml
 patches:
 - path: storage-class.yaml
 - path: indexer-resources.yaml
