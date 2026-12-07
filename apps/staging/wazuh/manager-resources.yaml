@@ -31,5 +31,5 @@ spec:
               cpu: 400m
               memory: 1Gi
             limits:
-              cpu: 400m
+              cpu: 2
               memory: 2Gi
