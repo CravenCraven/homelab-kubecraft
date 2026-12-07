@@ -3,6 +3,8 @@ kind: Kustomization
 namespace: wazuh
 resources:
   - ../../base/wazuh
+  - indexer-certs.yaml
+  - dashboard-certs.yaml
 patches:
 - path: storage-class.yaml
 - path: indexer-resources.yaml
