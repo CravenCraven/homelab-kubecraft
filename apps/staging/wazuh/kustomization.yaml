@@ -8,3 +8,4 @@ patches:
 - path: indexer-resources.yaml
 - path: wazuh-resources.yaml
 - path: node-selector.yaml
+- path: storage-size.yaml
