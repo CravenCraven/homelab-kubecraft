@@ -23,6 +23,7 @@ patches:
 - path: dashboard-service-patch.yaml
 - path: manager-resources.yaml
 - path: api-config-patch.yaml
+- path: dashboard-run-as-patch.yaml
 configMapGenerator:
   - name: wazuh-api-conf
     files:
