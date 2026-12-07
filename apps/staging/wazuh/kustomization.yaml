@@ -22,3 +22,8 @@ patches:
 - path: storage-size.yaml
 - path: dashboard-service-patch.yaml
 - path: manager-resources.yaml
+- path: api-config-patch.yaml
+configMapGenerator:
+  - name: wazuh-api-conf
+    files:
+      - api.yaml
