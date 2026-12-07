@@ -90,6 +90,10 @@ data:
             href: https://grafana.projectpattie.com
             description: Metrics and dashboards
             icon: grafana.png
+        - Wazuh:
+            href: http://wazuh.projectpattie.com
+            description: Security monitoring
+            icon: wazuh.png
   widgets.yaml: |
     - resources:
         cpu: true
