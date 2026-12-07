@@ -21,3 +21,4 @@ patches:
 - path: node-selector.yaml
 - path: storage-size.yaml
 - path: dashboard-service-patch.yaml
+- path: manager-resources.yaml
