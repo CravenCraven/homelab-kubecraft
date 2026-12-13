@@ -3,3 +3,4 @@ kind: Kustomization
 resources:
   - renovate
   - ../base/opentofu
+  - ../base/csi-driver-nfs

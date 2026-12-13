@@ -1,0 +1,10 @@
+apiVersion: storage.k8s.io/v1
+kind: StorageClass
+metadata:
+  name: nfs-extra
+provisioner: nfs.csi.k8s.io
+parameters:
+  server: 10.0.0.195
+  share: /srv/nfs/extra
+reclaimPolicy: Retain
+volumeBindingMode: Immediate
