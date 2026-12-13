@@ -4,4 +4,4 @@ resources:
   - repository.yaml
   - release.yaml
   - storageclass.yaml
-  - test-pvc.yaml
+
