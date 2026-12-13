@@ -61,3 +61,27 @@ sudo mkdir -p /srv/nfs/media-kubecraft/movies /srv/nfs/media-kubecraft/shows /sr
 sudo mkdir -p /srv/nfs/media-brasil/movies /srv/nfs/media-brasil/shows /srv/nfs/media-brasil/audiobooks /srv/nfs/media-brasil/music
 sudo chown -R 1000:1000 /srv/nfs/media-kubecraft /srv/nfs/media-brasil
 ```
+## Sharing the media drive over NFS
+
+### Lines added to /etc/exports
+
+    /srv/nfs/media-kubecraft  10.0.0.0/24(rw,sync,no_subtree_check,all_squash,anonuid=1000,anongid=1000)
+    /srv/nfs/media-brasil     10.0.0.0/24(rw,sync,no_subtree_check,all_squash,anonuid=1000,anongid=1000)
+
+### Turn on the NFS server
+
+    sudo systemctl enable --now nfs-server
+    sudo exportfs -ra
+
+### Firewall
+
+    sudo firewall-cmd --permanent --add-service=nfs --add-service=rpc-bind --add-service=mountd
+    sudo firewall-cmd --reload
+
+### Test from craventhegreat
+
+    showmount -e 10.0.0.195
+    sudo mkdir -p /mnt/nfstest
+    sudo mount -t nfs 10.0.0.195:/srv/nfs/media-brasil /mnt/nfstest
+    touch /mnt/nfstest/hello && ls -l /mnt/nfstest
+    rm /mnt/nfstest/hello && sudo umount /mnt/nfstest
