@@ -38,8 +38,12 @@ spec:
               mountPath: /config
             - name: cache
               mountPath: /cache
-            - name: media
-              mountPath: /media
+            - name: movies
+              mountPath: /media/movies
+            - name: shows
+              mountPath: /media/shows
+            - name: music
+              mountPath: /media/music
           startupProbe:
             httpGet:
               path: /health
@@ -69,6 +73,15 @@ spec:
         - name: cache
           emptyDir:
             sizeLimit: 10Gi
-        - name: media
-          persistentVolumeClaim:
-            claimName: jellyfin-media
+        - name: movies
+          nfs:
+            server: 10.0.0.195
+            path: /srv/nfs/media-kubecraft/movies
+        - name: shows
+          nfs:
+            server: 10.0.0.195
+            path: /srv/nfs/media-kubecraft/shows
+        - name: music
+          nfs:
+            server: 10.0.0.195
+            path: /srv/nfs/media-kubecraft/music
