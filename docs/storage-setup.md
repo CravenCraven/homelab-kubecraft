@@ -85,3 +85,19 @@ sudo chown -R 1000:1000 /srv/nfs/media-kubecraft /srv/nfs/media-brasil
     sudo mount -t nfs 10.0.0.195:/srv/nfs/media-brasil /mnt/nfstest
     touch /mnt/nfstest/hello && ls -l /mnt/nfstest
     rm /mnt/nfstest/hello && sudo umount /mnt/nfstest
+
+    ## Connecting the media shares on my Mac
+
+### Line in /etc/nfs.conf (Mac)
+
+    nfs.client.mount.options = resvport
+
+### Lines in the Mac's fstab (sudo EDITOR=nvim vifs)
+
+    10.0.0.195:/srv/nfs/media-kubecraft /Users/cravencraven/nfstest nfs resvport,rw 0 0
+    10.0.0.195:/srv/nfs/media-brasil /Users/cravencraven/nfs-brasil nfs resvport,rw 0 0
+
+### Turn it on
+
+    sudo automount -cv
+    ls ~/nfstest ~/nfs-brasil
