@@ -25,18 +25,6 @@ spec:
 apiVersion: v1
 kind: PersistentVolumeClaim
 metadata:
-  name: abs-audiobooks
-  namespace: audiobookshelf
-spec:
-  accessModes:
-    - ReadWriteOnce
-  resources:
-    requests:
-      storage: 15Gi
----
-apiVersion: v1
-kind: PersistentVolumeClaim
-metadata:
   name: abs-podcasts
   namespace: audiobookshelf
 spec:

@@ -60,8 +60,9 @@ spec:
           persistentVolumeClaim:
             claimName: abs-metadata
         - name: audiobooks
-          persistentVolumeClaim:
-            claimName: abs-audiobooks
+          nfs:
+            server: 10.0.0.195
+            path: /srv/nfs/media-kubecraft/audiobooks
         - name: podcasts
           persistentVolumeClaim:
             claimName: abs-podcasts
