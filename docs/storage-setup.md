@@ -61,6 +61,7 @@ sudo mkdir -p /srv/nfs/media-kubecraft/movies /srv/nfs/media-kubecraft/shows /sr
 sudo mkdir -p /srv/nfs/media-brasil/movies /srv/nfs/media-brasil/shows /srv/nfs/media-brasil/audiobooks /srv/nfs/media-brasil/music
 sudo chown -R 1000:1000 /srv/nfs/media-kubecraft /srv/nfs/media-brasil
 ```
+
 ## Sharing the media drive over NFS
 
 ### Lines added to /etc/exports
@@ -101,3 +102,8 @@ sudo chown -R 1000:1000 /srv/nfs/media-kubecraft /srv/nfs/media-brasil
 
     sudo automount -cv
     ls ~/nfstest ~/nfs-brasil
+
+## Tupac (Fedora) NFS mounts
+
+10.0.0.195:/srv/nfs/media-kubecraft /mnt/media-kubecraft nfs defaults,nofail,_netdev,x-systemd.automount 0 0
+10.0.0.195:/srv/nfs/media-brasil /mnt/media-brasil nfs defaults,nofail,_netdev,x-systemd.automount 0 0
