@@ -1,0 +1,25 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: status-dashboard
+  name: status-dashboard
+  namespace: status-dashboard
+spec:
+  selector:
+    matchLabels:
+      app: status-dashboard
+  template:
+    metadata:
+      labels:
+        app: status-dashboard
+    spec:
+      serviceAccountName: status-dashboard
+      containers:
+        - image: ghcr.io/cravencraven/status-dashboard:0.1.0
+          name: status-dashboard
+          ports:
+            - containerPort: 8000
+          env:
+            - name: PROMETHEUS_URL
+              value: http://prometheus-operated.monitoring.svc:9090
