@@ -8,6 +8,7 @@ resources:
   - ../base/mealie
   - ../base/ntfy
   - ../base/littlelink
+  - ../base/status-dashboard
   - audiobookshelf
   - scorecard
   - pgadmin
