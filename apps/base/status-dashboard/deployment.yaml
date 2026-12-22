@@ -16,7 +16,7 @@ spec:
     spec:
       serviceAccountName: status-dashboard
       containers:
-        - image: ghcr.io/cravencraven/status-dashboard:0.2.0
+        - image: ghcr.io/cravencraven/status-dashboard:0.2.1
           name: status-dashboard
           ports:
             - containerPort: 8000
