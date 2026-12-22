@@ -46,4 +46,6 @@ data:
       service: http://traefik.kube-system.svc.cluster.local:80
     - hostname: grafana.projectpattie.com
       service: http://traefik.kube-system.svc.cluster.local:80
+    - hostname: status.projectpattie.com
+      service: http://traefik.kube-system.svc.cluster.local:80
     - service: http_status:404
