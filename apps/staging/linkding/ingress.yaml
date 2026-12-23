@@ -5,7 +5,7 @@ metadata:
 spec:
   ingressClassName: traefik
   rules:
-    - host: lds.projectpattie.com
+    - host: links.projectpattie.com
       http:
         paths:
           - backend:
