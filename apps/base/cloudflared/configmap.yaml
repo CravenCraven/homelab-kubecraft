@@ -11,7 +11,7 @@ data:
     no-autoupdate: true
     ingress:
     - hostname: links.projectpattie.com
-      service: http://linkding.linkding.svc.cluster.local:9090
+      service: http://traefik.kube-system.svc.cluster.local:80
     - hostname: home.projectpattie.com
       service: http://homepage.homepage.svc.cluster.local:3000
     - hostname: mealie.projectpattie.com
