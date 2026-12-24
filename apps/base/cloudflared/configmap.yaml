@@ -19,7 +19,7 @@ data:
     - hostname: ntfy.projectpattie.com
       service: http://traefik.kube-system.svc.cluster.local:80
     - hostname: me.projectpattie.com
-      service: http://littlelink.littlelink.svc.cluster.local:3000
+      service: http://traefik.kube-system.svc.cluster.local:80
     - hostname: abs.projectpattie.com
       service: http://audiobookshelf.audiobookshelf.svc.cluster.local:3005
     - hostname: n8n.projectpattie.com
