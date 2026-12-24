@@ -21,7 +21,7 @@ data:
     - hostname: me.projectpattie.com
       service: http://traefik.kube-system.svc.cluster.local:80
     - hostname: abs.projectpattie.com
-      service: http://audiobookshelf.audiobookshelf.svc.cluster.local:3005
+      service: http://traefik.kube-system.svc.cluster.local:80
     - hostname: n8n.projectpattie.com
       service: http://traefik.kube-system.svc.cluster.local:80
     - hostname: auth.projectpattie.com
