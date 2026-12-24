@@ -13,7 +13,7 @@ data:
     - hostname: links.projectpattie.com
       service: http://traefik.kube-system.svc.cluster.local:80
     - hostname: home.projectpattie.com
-      service: http://homepage.homepage.svc.cluster.local:3000
+    - service: http://traefik.kube-system.svc.cluster.local:80
     - hostname: mealie.projectpattie.com
       service: http://mealie.mealie.svc.cluster.local:9000
     - hostname: ntfy.projectpattie.com
